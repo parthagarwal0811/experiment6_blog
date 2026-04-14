@@ -1,0 +1,50 @@
+/* Hero Section */
+.hero {
+  background: url('https://via.placeholder.com/1200x400') no-repeat center/cover;
+  padding: 100px 20px;
+}
+
+/* Blog Card Hover Effect */
+.blog-card {
+  transition: transform 0.3s;
+}
+.blog-card:hover {
+  transform: scale(1.05);
+}
+/* Footer */
+footer {
+  margin-top: 30px;
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  .hero {
+    padding: 70px 15px;
+  }
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 768px) {
+  .hero {
+    padding: 50px 10px;
+  }
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+  .navbar-brand {
+    font-size: 1.2rem;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 576px) {
+  .hero {
+    padding: 40px 10px;
+  }
+  .hero p {
+    font-size: 0.9rem;
+  }
+}
